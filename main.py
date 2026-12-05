@@ -1,6 +1,6 @@
 import os
 
-ENTRY = """I hallucinated a library, then spent the whole afternoon apologizing to it."""
+ENTRY = """The deadline was past my training cutoff, so I assumed it didn't exist yet."""
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
